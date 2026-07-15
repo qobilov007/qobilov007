@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there 👋 I'm Xojiakbar Qobilov
 
-<!--
-**qobilov007/qobilov007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 High School Computer Science Student
 
-Here are some ideas to get you started:
+🚀 Passionate about Full-Stack Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌍 Based in Tashkent, Uzbekistan
+
+---
+
+## 🚀 Tech Stack
+
+JavaScript • TypeScript • React • Next.js • Node.js • Express • MongoDB • Tailwind CSS
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced React
+- Next.js
+- System Design
+- Data Structures & Algorithms
+
+---
+
+## 📌 Featured Projects
+
+⚖️ SherLegal
+Digital legal case management system built with Next.js.
+
+🏥 Shakh-Klinik
+Full-stack clinic management web application.
+
+---
+
+## 🎯 Goals for 2026
+
+- Build 8+ real-world projects
+- Improve open-source contributions
+- Prepare a strong portfolio for university applications
